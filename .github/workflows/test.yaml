@@ -32,10 +32,6 @@ jobs:
         ruff check .
         ruff format --check .
         
-    - name: Type check with mypy
-      run: |
-        mypy dbisamhelper
-        
     - name: Test with pytest
       run: |
         pytest

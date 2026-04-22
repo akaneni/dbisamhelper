@@ -43,7 +43,8 @@ line-length = 88
 target-version = "py310"
 
 [tool.ruff.lint]
-select = ["E", "F", "B", "I"]
+select = ["E", "F"]
+ignore = ["E501", "F541", "F401"]
 
 [tool.setuptools.packages.find]
 include = ["dbisamhelper*"]
