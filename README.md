@@ -2,11 +2,16 @@
 
 Ferramenta Python para leitura de tabelas DBISAM (`.dat`), extração de estrutura e exportação para JSON.
 
+[![CI](https://github.com/akaneni/dbisamhelper/actions/workflows/test.yaml/badge.svg)](https://github.com/akaneni/dbisamhelper/actions/workflows/test.yaml)
+[![PyPI version](https://badge.fury.io/py/dbisamhelper.svg)](https://badge.fury.io/py/dbisamhelper)
+[![Python versions](https://img.shields.io/pypi/pyversions/dbisamhelper.svg)](https://pypi.org/project/dbisamhelper/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 ## Instalação
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/dbisamhelper.git
+git clone https://github.com/akaneni/dbisamhelper.git
 cd dbisamhelper
 
 # Instale em modo de desenvolvimento
