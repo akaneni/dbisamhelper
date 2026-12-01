@@ -68,9 +68,9 @@ from dbisamhelper import DBISAMTable, export_full, to_json
 table = DBISAMTable("caminho/para/tabela.dat")
 
 # Ver estrutura
-print(table.fields())          # Lista de nomes de campos
-print(table.total_rows)        # Total de registros
-print(table.structure())       # Dict completo da estrutura
+print(table.fields())  # Lista de nomes de campos
+print(table.total_rows)  # Total de registros
+print(table.structure())  # Dict completo da estrutura
 
 # Iterar registros (como dicts)
 for row in table.rows():

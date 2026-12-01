@@ -55,9 +55,7 @@ def cmd_json(args: argparse.Namespace) -> None:
         json_str = to_json(data, pretty=not args.compact)
 
         if args.output:
-            output_path = save_json(
-                data, args.output, pretty=not args.compact
-            )
+            output_path = save_json(data, args.output, pretty=not args.compact)
             print(f"✓ Salvo em: {output_path}")
             print(f"  Campos: {table.total_fields}")
             print(f"  Registros: {table.total_rows}")
@@ -105,7 +103,9 @@ def cmd_batch(args: argparse.Namespace) -> None:
                 print(f"║  {status_icon} {r['table_name']:<25} ERRO: {r['error']}")
 
         print(f"╠══════════════════════════════════════════════════")
-        print(f"║  Total: {len(results)} tabelas | ✓ {ok_count} OK | ✗ {err_count} erros")
+        print(
+            f"║  Total: {len(results)} tabelas | ✓ {ok_count} OK | ✗ {err_count} erros"
+        )
         print(f"╚══════════════════════════════════════════════════")
 
     except Exception as e:
@@ -169,7 +169,8 @@ def main() -> None:
         help="Caminho para o arquivo .dat",
     )
     sp_json.add_argument(
-        "-o", "--output",
+        "-o",
+        "--output",
         type=str,
         default=None,
         help="Salvar JSON em arquivo (ao invés de stdout)",
@@ -215,7 +216,8 @@ def main() -> None:
         help="Diretório contendo arquivos .dat",
     )
     sp_batch.add_argument(
-        "-o", "--output",
+        "-o",
+        "--output",
         type=str,
         default=None,
         help="Diretório de saída para os arquivos JSON",
