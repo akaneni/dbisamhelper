@@ -398,9 +398,7 @@ class DBISAMTable:
         # Nome do campo: prefixado pelo tamanho
         name_length = struct.unpack_from("<B", data, 0x02)[0]
         if name_length > 162:
-            raise RuntimeError(
-                f"Tamanho do nome inesperado: {name_length} (máx. 162)"
-            )
+            raise RuntimeError(f"Tamanho do nome inesperado: {name_length} (máx. 162)")
         col_name_buf = struct.unpack_from(f"<{name_length}s", data, 0x03)[0]
         name = create_string_buffer(col_name_buf).value.decode("utf-8")
 
@@ -445,9 +443,7 @@ class DBISAMTable:
         if index < 0:
             raise IndexError(f"Índice negativo: {index}")
         if index >= total:
-            raise IndexError(
-                f"Índice {index} fora dos limites. Total: {total}"
-            )
+            raise IndexError(f"Índice {index} fora dos limites. Total: {total}")
 
         row_offset = self._data_offset + (index * self._row_size)
         row_data = self._data[row_offset : row_offset + self._row_size]
